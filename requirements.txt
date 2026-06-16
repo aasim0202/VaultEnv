@@ -1,0 +1,12 @@
+# VaultEnv runtime dependencies
+# Install with:  pip install -r requirements.txt
+#
+# NOTE: tkinter is part of the Python standard library but on Debian/Ubuntu
+# based systems (incl. Lubuntu) it must be installed separately via apt:
+#     sudo apt install python3-tk
+# pyperclip on Linux also needs a clipboard backend:
+#     sudo apt install xclip            (or xsel)
+
+customtkinter>=5.2.0
+cryptography>=42.0.0
+pyperclip>=1.8.2

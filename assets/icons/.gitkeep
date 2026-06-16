@@ -1,0 +1,2 @@
+# Drop optional .png icon files here. VaultEnv falls back to emoji glyphs when
+# no icon files are present, so this directory may stay empty.
